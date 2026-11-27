@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#153653">
+  <meta name="description" content="View and update your private DJ Science College account profile.">
+  <title>My Profile | DJ Sindh Government Science College</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="auth.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner auth-header">
+      <a class="brand" href="index.html" aria-label="DJ Science College home">
+        <img src="images/images%20(5).jpg" alt="">
+        <span><span class="brand-name">DJ Science College</span><span class="brand-subtitle">Sindh Government · Karachi</span></span>
+      </a>
+      <nav class="account-nav" aria-label="Account navigation">
+        <a href="index.html">College website</a>
+        <a href="admin.html" data-admin-link hidden>Admin dashboard</a>
+        <button class="button button-secondary button-small" type="button" data-auth-logout>Sign out</button>
+      </nav>
+    </div>
+  </header>
+  <main data-auth-notice>
+    <section class="page-intro">
+      <div class="container">
+        <p class="eyebrow">Your account</p>
+        <h1>My profile</h1>
+        <p>Manage your account details. Your college role is assigned by an administrator.</p>
+      </div>
+    </section>
+    <section class="section section-white" data-auth-required hidden>
+      <div class="container profile-grid">
+        <section class="profile-summary" aria-labelledby="profile-summary-heading">
+          <p class="eyebrow">Account details</p>
+          <h2 id="profile-summary-heading" data-profile-name>College community member</h2>
+          <p data-profile-email></p>
+          <span class="role-badge" data-profile-role>Student</span>
+        </section>
+        <form class="auth-form profile-form" id="profile-form">
+          <h2>Update your profile</h2>
+          <div class="form-field">
+            <label for="profile-display-name">Display name</label>
+            <input id="profile-display-name" name="display_name" autocomplete="name" maxlength="80" required>
+          </div>
+          <button class="button" type="submit">Save changes</button>
+          <p class="form-status" data-status role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="auth-footer"><a href="index.html">DJ Sindh Government Science College · Karachi</a></footer>
+</body>
+</html>

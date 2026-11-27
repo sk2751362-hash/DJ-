@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#153653">
+  <meta name="description" content="Explore the academic departments listed for D.J. Sindh Government Science College, Karachi.">
+  <title>Departments | DJ Sindh Government Science College</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+  <script type="module" src="auth.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="DJ Science College home">
+        <img src="images/images%20(5).jpg" alt="">
+        <span><span class="brand-name">DJ Science College</span><span class="brand-subtitle">Sindh Government · Karachi</span></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><span class="menu-toggle-lines" aria-hidden="true"></span></button>
+      <nav class="main-nav" id="site-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a><a href="about.html">About</a><a href="departments.html" aria-current="page">Departments</a><a href="student-life.html">Students Life</a><a href="news-events.html">News &amp; Events</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact Us</a>
+        <a href="login.html" data-auth-link>Sign in</a><a href="admin.html" data-admin-link hidden>Admin</a><button class="nav-auth-button" type="button" data-auth-logout hidden>Sign out</button>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="page-intro">
+      <div class="container">
+        <p class="eyebrow">Academic areas</p>
+        <h1>Departments &amp; disciplines</h1>
+        <p>Explore the college’s listed departments across science, humanities, languages and physical education.</p>
+      </div>
+    </section>
+    <section class="section section-white">
+      <div class="container">
+        <div class="department-intro-grid" data-reveal>
+          <figure class="photo-frame department-photo">
+            <img src="images/images%20(8).jpg" alt="Students attending a lecture in a college hall" loading="lazy" decoding="async">
+            <figcaption class="photo-caption">A shared classroom; not a department-specific laboratory</figcaption>
+          </figure>
+          <div class="department-intro-copy">
+            <p class="eyebrow">A broad academic community</p>
+            <h2>Academic departments on one historic campus</h2>
+            <p>The department list spans scientific disciplines, languages and humanities. The classroom photograph shows a shared learning space; no department-specific laboratory photographs were available among the supplied assets.</p>
+          </div>
+        </div>
+        <div class="department-grid department-grid-complete" data-department-list>
+          <article class="department-card">
+            <span class="department-symbol" aria-hidden="true">BT</span>
+            <h3>Botany</h3>
+            <p>Explore plant life, its structures and its place in the natural world.</p>
+          </article>
+          <article class="department-card">
+            <span class="department-symbol" aria-hidden="true">CH</span>
+            <h3>Chemistry</h3>
+            <p>Examine the composition and properties of substances and the changes they undergo.</p>
+          </article>
+          <article class="department-card">
+            <span class="department-symbol" aria-hidden="true">EN</span>
+            <h3>English</h3>
+            <p>Study English language, literature and written communication.</p>
+          </article>
+          <article class="department-card">
+            <span class="department-symbol" aria-hidden="true">IS</span>
+            <h3>Islamic Studies</h3>
+            <p>Explore Islamic thought, texts, traditions and history.</p>
+          </article>
+          <article class="department-card">
+            <span class="department-symbol" aria-hidden="true">CS</span>
+            <h3>Computer Science</h3>
+            <p>Build foundations in computing, algorithms and digital systems.</p>
+          </article>
+          <article class="department-card">
+            <span class="department-symbol" aria-hidden="true">MA</span>
+            <h3>Mathematics</h3>
+            <p>Develop quantitative reasoning and explore mathematical ideas and methods.</p>
+          </article>
+          <article class="department-card">
+            <span class="department-symbol" aria-hidden="true">PS</span>
+            <h3>Pakistan Studies</h3>
+            <p>Explore the history, society, geography and civic life of Pakistan.</p>
+          </article>
+          <article class="department-card">
+            <span class="department-symbol" aria-hidden="true">PE</span>
+            <h3>Physical Education and Sports</h3>
+            <p>Learn about physical activity, fitness, movement and sport.</p>
+          </article>
+          <article class="department-card">
+            <span class="department-symbol" aria-hidden="true">PH</span>
+            <h3>Physics</h3>
+            <p>Understand matter, energy, motion and the physical world.</p>
+          </article>
+          <article class="department-card">
+            <span class="department-symbol" aria-hidden="true">SI</span>
+            <h3>Sindhi</h3>
+            <p>Study the Sindhi language, literature and cultural expression.</p>
+          </article>
+          <article class="department-card">
+            <span class="department-symbol" aria-hidden="true">UR</span>
+            <h3>Urdu</h3>
+            <p>Study Urdu language, literature and written expression.</p>
+          </article>
+          <article class="department-card">
+            <span class="department-symbol" aria-hidden="true">ZO</span>
+            <h3>Zoology</h3>
+            <p>Explore animal life, biological systems and the diversity of organisms.</p>
+          </article>
+        </div>
+        <p class="note section-note">This roster reflects the requested department selection from the D.J. Science College listing. Current programme availability, subject combinations and facilities may change; confirm details with the college.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-main">
+        <div class="footer-brand"><a class="brand" href="index.html"><img src="images/images%20(5).jpg" alt=""><span><span class="brand-name">DJ Science College</span><span class="brand-subtitle">Sindh Government · Karachi</span></span></a><p>An introduction to DJ Sindh Government Science College, Karachi.</p></div>
+        <nav class="footer-links" aria-label="Footer navigation"><a href="index.html">Home</a><a href="about.html">About</a><a href="departments.html">Departments</a><a href="student-life.html">Students Life</a><a href="news-events.html">News &amp; Events</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact Us</a></nav>
+      </div>
+      <div class="footer-bottom">DJ Sindh Government Science College · Karachi</div>
+    </div>
+  </footer>
+</body>
+</html>

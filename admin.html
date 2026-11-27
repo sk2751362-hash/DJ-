@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#153653">
+  <meta name="description" content="Role-protected dashboard for managing college accounts, departments and announcements.">
+  <title>Admin Dashboard | DJ Sindh Government Science College</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="auth.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner auth-header">
+      <a class="brand" href="index.html" aria-label="DJ Science College home">
+        <img src="images/images%20(5).jpg" alt="">
+        <span><span class="brand-name">DJ Science College</span><span class="brand-subtitle">Sindh Government · Karachi</span></span>
+      </a>
+      <nav class="account-nav" aria-label="Account navigation">
+        <a href="index.html">College website</a>
+        <a href="profile.html">My profile</a>
+        <button class="button button-secondary button-small" type="button" data-auth-logout>Sign out</button>
+      </nav>
+    </div>
+  </header>
+  <main data-auth-notice>
+    <section class="page-intro">
+      <div class="container">
+        <p class="eyebrow">Administration</p>
+        <h1>College dashboard</h1>
+        <p>Manage registered accounts, academic departments and public announcements.</p>
+      </div>
+    </section>
+    <section class="section section-white" data-auth-required hidden>
+      <div class="container admin-layout">
+        <section class="admin-panel" aria-labelledby="users-heading">
+          <div class="section-heading">
+            <p class="eyebrow">Account access</p>
+            <h2 id="users-heading">Users &amp; roles</h2>
+            <p>New invitations start as Students. Role changes are recorded by a protected database function.</p>
+          </div>
+          <form class="admin-form admin-invite-form" id="invite-user-form">
+            <div class="form-field">
+              <label for="invite-display-name">Name (optional)</label>
+              <input id="invite-display-name" name="display_name" autocomplete="name" maxlength="80">
+            </div>
+            <div class="form-field">
+              <label for="invite-email">Email address</label>
+              <input id="invite-email" name="email" type="email" autocomplete="email" maxlength="254" required>
+            </div>
+            <button class="button" type="submit">Invite student</button>
+            <p class="form-status" id="invite-user-status" role="status" aria-live="polite"></p>
+          </form>
+          <div id="admin-users-list" class="admin-list" aria-live="polite"></div>
+          <p class="form-status" id="admin-users-status" role="status" aria-live="polite"></p>
+          <div class="admin-pagination">
+            <button class="button button-secondary button-small" type="button" id="users-previous" disabled>Previous</button>
+            <span id="users-page-label">Page 1</span>
+            <button class="button button-secondary button-small" type="button" id="users-next" disabled>Next</button>
+          </div>
+        </section>
+
+        <section class="admin-panel" aria-labelledby="departments-heading">
+          <div class="section-heading">
+            <p class="eyebrow">Academic information</p>
+            <h2 id="departments-heading">Departments</h2>
+            <p>Manage the public department list. Optional images must use a project path such as images/lab.jpg.</p>
+          </div>
+          <form class="admin-form" id="admin-department-form">
+            <input type="hidden" name="id">
+            <div class="form-field">
+              <label for="department-name">Department name</label>
+              <input id="department-name" name="name" maxlength="100" required>
+            </div>
+            <div class="form-field">
+              <label for="department-slug">URL slug</label>
+              <input id="department-slug" name="slug" pattern="[a-z0-9]+(-[a-z0-9]+)*" maxlength="100" required>
+            </div>
+            <div class="form-field">
+              <label for="department-description">Description</label>
+              <textarea id="department-description" name="description" maxlength="500" required></textarea>
+            </div>
+            <div class="form-field">
+              <label for="department-image">Optional image path</label>
+              <input id="department-image" name="image_path" maxlength="200" placeholder="images/lab.jpg">
+            </div>
+            <div class="form-field">
+              <label for="department-order">Display order</label>
+              <input id="department-order" name="sort_order" type="number" min="0" max="999" value="0">
+            </div>
+            <div class="admin-form-actions">
+              <button class="button" type="submit">Add department</button>
+              <button class="button button-secondary button-small" type="reset">Clear</button>
+            </div>
+            <p class="form-status" id="admin-department-status" role="status" aria-live="polite"></p>
+          </form>
+          <div id="admin-departments-list" class="admin-list"></div>
+        </section>
+
+        <section class="admin-panel" aria-labelledby="announcements-heading">
+          <div class="section-heading">
+            <p class="eyebrow">Public website</p>
+            <h2 id="announcements-heading">News &amp; announcements</h2>
+            <p>Save drafts privately, or publish verified notices to the public News &amp; Events page.</p>
+          </div>
+          <form class="admin-form" id="admin-announcement-form">
+            <input type="hidden" name="id">
+            <div class="form-field">
+              <label for="announcement-title">Title</label>
+              <input id="announcement-title" name="title" maxlength="160" required>
+            </div>
+            <div class="form-field">
+              <label for="announcement-body">Announcement</label>
+              <textarea id="announcement-body" name="body" maxlength="4000" required></textarea>
+            </div>
+            <label class="checkbox-field">
+              <input name="published" type="checkbox">
+              Publish on the public website
+            </label>
+            <div class="admin-form-actions">
+              <button class="button" type="submit">Add announcement</button>
+              <button class="button button-secondary button-small" type="reset">Clear</button>
+            </div>
+            <p class="form-status" id="admin-announcement-status" role="status" aria-live="polite"></p>
+          </form>
+          <div id="admin-announcements-list" class="admin-list"></div>
+        </section>
+      </div>
+    </section>
+  </main>
+  <footer class="auth-footer"><a href="index.html">DJ Sindh Government Science College · Karachi</a></footer>
+</body>
+</html>

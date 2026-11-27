@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#153653">
+  <meta name="description" content="Sign in to your DJ Science College account.">
+  <title>Sign In | DJ Sindh Government Science College</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="auth.js"></script>
+</head>
+<body>
+  <main class="auth-portal" data-auth-notice>
+    <div class="auth-portal-content">
+      <aside class="auth-identity">
+        <a class="auth-brand" href="index.html" aria-label="DJ Science College home">
+          <span class="auth-brand-name">D.J. Sindh Government Science College</span>
+          <span class="auth-brand-location">Karachi, Pakistan</span>
+        </a>
+        <p class="auth-identity-label">College Portal</p>
+      </aside>
+      <section class="auth-main" aria-labelledby="auth-heading">
+        <div class="auth-form-shell">
+          <h1 id="auth-heading">Sign In</h1>
+          <form class="auth-form" id="login-form">
+            <div class="form-field">
+              <label for="login-email">Email address</label>
+              <input id="login-email" name="email" type="email" autocomplete="email" maxlength="254" required>
+            </div>
+            <div class="form-field">
+              <label for="login-password">Password</label>
+              <div class="password-input-wrap">
+                <input id="login-password" name="password" type="password" autocomplete="current-password" required>
+                <button class="password-toggle" type="button" data-password-toggle aria-controls="login-password" aria-pressed="false">Show</button>
+              </div>
+            </div>
+            <div class="auth-recovery-link">
+              <a href="forgot-password.html">Forgot Password?</a>
+            </div>
+            <div class="captcha-widget" data-captcha-widget hidden></div>
+            <p class="field-help captcha-status" data-captcha-status role="status"></p>
+            <button class="button auth-submit" type="submit">Sign In</button>
+            <p class="form-status" data-status role="status" aria-live="polite"></p>
+          </form>
+          <div class="verification-resend">
+            <button class="auth-inline-action" type="button" data-resend-verification>Resend verification email</button>
+            <p class="form-status" data-resend-status role="status" aria-live="polite"></p>
+          </div>
+          <p class="auth-signup-link">Don't have an account? <a href="signup.html">Sign Up</a></p>
+        </div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

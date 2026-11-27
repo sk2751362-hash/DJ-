@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#153653">
+  <meta name="description" content="Create and verify your DJ Science College account.">
+  <title>Sign Up | DJ Sindh Government Science College</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="auth.js"></script>
+</head>
+<body>
+  <main class="auth-portal" data-auth-notice>
+    <div class="auth-portal-content">
+      <aside class="auth-identity">
+        <a class="auth-brand" href="index.html" aria-label="DJ Science College home">
+          <span class="auth-brand-name">D.J. Sindh Government Science College</span>
+          <span class="auth-brand-location">Karachi, Pakistan</span>
+        </a>
+        <p class="auth-identity-label">College Portal</p>
+      </aside>
+      <section class="auth-main" aria-labelledby="auth-heading">
+        <div class="auth-form-shell">
+          <h1 id="auth-heading">Sign Up</h1>
+          <form class="auth-form" id="signup-form">
+            <div class="form-field">
+              <label for="signup-name">Full Name</label>
+              <input id="signup-name" name="display_name" autocomplete="name" maxlength="80" required>
+            </div>
+            <div class="form-field">
+              <label for="signup-email">Email Address</label>
+              <input id="signup-email" name="email" type="email" autocomplete="email" maxlength="254" required>
+            </div>
+            <div class="form-field">
+              <label for="signup-password">Password</label>
+              <div class="password-input-wrap">
+                <input id="signup-password" name="password" type="password" autocomplete="new-password" minlength="8" maxlength="72" aria-describedby="password-guidance" required>
+                <button class="password-toggle" type="button" data-password-toggle aria-controls="signup-password" aria-pressed="false">Show</button>
+              </div>
+              <span class="field-help" id="password-guidance">Use at least 8 characters. Avoid reusing a password from another site.</span>
+            </div>
+            <div class="form-field">
+              <label for="signup-password-confirmation">Confirm Password</label>
+              <div class="password-input-wrap">
+                <input id="signup-password-confirmation" name="password_confirmation" type="password" autocomplete="new-password" minlength="8" maxlength="72" required>
+                <button class="password-toggle" type="button" data-password-toggle aria-controls="signup-password-confirmation" aria-pressed="false">Show</button>
+              </div>
+            </div>
+            <div class="captcha-widget" data-captcha-widget hidden></div>
+            <p class="field-help captcha-status" data-captcha-status role="status"></p>
+            <button class="button auth-submit" type="submit">Create account</button>
+            <p class="form-status" data-status role="status" aria-live="polite"></p>
+          </form>
+          <p class="auth-role-note">Account roles are assigned by an administrator. You cannot choose or change your own role.</p>
+          <p class="auth-signup-link">Already registered? <a href="login.html">Sign In</a></p>
+        </div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
